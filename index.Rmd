@@ -4,10 +4,55 @@ author: "windy duan pasaribu"
 date: "2025-10-30"
 output: html_document
 ---
+Pendahuluan
 
+Indeks kebahagiaan merupakan salah satu indikator penting untuk mengukur tingkat kesejahteraan subjektif masyarakat di suatu wilayah.
+Badan Pusat Statistik (BPS) secara rutin melakukan survei Indeks Kebahagiaan Indonesia (IKH) untuk menilai tingkat kebahagiaan penduduk di seluruh provinsi.
+
+Data ini menggambarkan bagaimana persepsi masyarakat terhadap kehidupannya dari berbagai dimensi seperti:
+
+Kehidupan pribadi dan sosial
+
+Kondisi ekonomi dan pekerjaan
+
+Lingkungan dan waktu luang
+
+Dalam laporan ini, akan dilakukan analisis perbandingan antara nilai indeks kebahagiaan tahun 2017 dan 2021,
+serta melihat perubahan (kenaikan atau penurunan) yang terjadi di setiap provinsi.
+
+Tujuan
+
+Tujuan dari analisis ini adalah:
+
+Mengetahui tingkat kebahagiaan di masing-masing provinsi tahun 2017 dan 2021.
+
+Menganalisis perubahan nilai indeks kebahagiaan antar periode.
+
+Mengidentifikasi provinsi dengan peningkatan atau penurunan kebahagiaan paling signifikan.
+
+Menyajikan hasil dalam bentuk visualisasi yang informatif dan menarik.
+
+Sumber Data
+
+Data diambil dari Badan Pusat Statistik (BPS) melalui publikasi resmi Indeks Kebahagiaan Indonesia 2021.
+Dataset berisi nilai indeks kebahagiaan tiap provinsi di Indonesia pada tahun 2017 dan 2021, beserta peringkatnya.
+
+Nama file data: indeks_kebahagiaan
+Kolom yang digunakan:
+
+Provinsi
+
+- 2017
+
+- 2021
+
+- Rank2017
+
+- Rank2021
 ```{r}
 library(ggplot2)
 library(readr)
+library(readxl)
 Indeks_Kebahagiaan <- read_excel("Indeks Kebahagiaan Menurut Provinsi.xlsx")
 
 head(Indeks_Kebahagiaan)
