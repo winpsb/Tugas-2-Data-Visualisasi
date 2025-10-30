@@ -1,0 +1,28 @@
+---
+title: "Tugas 2 indeks bahagia"
+author: "windy duan pasaribu"
+date: "2025-10-30"
+output: html_document
+---
+
+```{r}
+library(ggplot2)
+library(readr)
+Indeks_Kebahagiaan <- read_excel("Indeks Kebahagiaan Menurut Provinsi.xlsx")
+
+head(Indeks_Kebahagiaan)
+
+
+```
+
+# Penjelasan:
+Kode di atas membaca file xlsx berisi data indeks kebahagiaan dan menampilkan 6 baris pertama untuk memastikan data terbaca dengan benar.
+
+```{r}
+
+
+
+
+
+```
+
